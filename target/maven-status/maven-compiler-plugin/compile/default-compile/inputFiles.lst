@@ -1,0 +1,15 @@
+C:\Users\NSW\Desktop\secure-notes\secure-notes\src\main\java\com\notes\controller\AdminController.java
+C:\Users\NSW\Desktop\secure-notes\secure-notes\src\main\java\com\notes\service\NoteService.java
+C:\Users\NSW\Desktop\secure-notes\secure-notes\src\main\java\com\notes\config\GlobalExceptionHandler.java
+C:\Users\NSW\Desktop\secure-notes\secure-notes\src\main\java\com\notes\service\AuthService.java
+C:\Users\NSW\Desktop\secure-notes\secure-notes\src\main\java\com\notes\repository\NoteRepository.java
+C:\Users\NSW\Desktop\secure-notes\secure-notes\src\main\java\com\notes\dto\NoteDto.java
+C:\Users\NSW\Desktop\secure-notes\secure-notes\src\main\java\com\notes\dto\RegisterRequest.java
+C:\Users\NSW\Desktop\secure-notes\secure-notes\src\main\java\com\notes\entity\Note.java
+C:\Users\NSW\Desktop\secure-notes\secure-notes\src\main\java\com\notes\controller\AuthController.java
+C:\Users\NSW\Desktop\secure-notes\secure-notes\src\main\java\com\notes\repository\UserRepository.java
+C:\Users\NSW\Desktop\secure-notes\secure-notes\src\main\java\com\notes\service\CustomUserDetailsService.java
+C:\Users\NSW\Desktop\secure-notes\secure-notes\src\main\java\com\notes\SecureNotesApplication.java
+C:\Users\NSW\Desktop\secure-notes\secure-notes\src\main\java\com\notes\config\SecurityConfig.java
+C:\Users\NSW\Desktop\secure-notes\secure-notes\src\main\java\com\notes\controller\NoteController.java
+C:\Users\NSW\Desktop\secure-notes\secure-notes\src\main\java\com\notes\entity\AppUser.java
